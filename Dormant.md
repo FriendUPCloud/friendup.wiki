@@ -6,18 +6,18 @@ Dormant is always available in a Friend system. It opens up the world to develop
 
 Example:
 
-launch FriendCreate
+<pre>launch FriendCreate
 cd FriendCreate:Functions/
 insert "Hello, this is written using Dormant"
-selectall
+selectall</pre>
 
 Using Friend Network on a different machine:
 
-fnet connect MyFriendsComputer
+<pre>fnet connect MyFriendsComputer
 launch FriendCreate
 cd FriendCreate:Functions/
 insert "Hey! Just started the app for you and left a message."
-exit
+exit</pre>
 
 Dormant creates virtual file systems out of Friend applications. This allows an advanced user to enter into these disks and execute virtual executables. These disks can be shared over the network, allowing for some very advanced operations that are unseen in most other operating systems.
 
