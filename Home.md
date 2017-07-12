@@ -20,4 +20,6 @@ Please contact the OSS project at:
  * tw@friendup.cloud - Thomas Wollburg, VP of Research & Development
  * ht@friendup.cloud - Hogne Titlestad, Chief Technology Architect
 
+... or simply perform a pull request.
+
 ..and we will get you enrolled :smiley_cat:
