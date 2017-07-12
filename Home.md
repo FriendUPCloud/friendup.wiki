@@ -22,4 +22,4 @@ Please contact the OSS project at:
 
 ... or simply perform a pull request.
 
-..and we will get you enrolled :smiley_cat:
+... and we will get you enrolled :smiley_cat:
