@@ -24,6 +24,6 @@ Please contact the OSS project at:
 
 ... and we will get you enrolled :smiley_cat:
 
-Please use our IRC chat room to talk with us directly.
+**Please use our IRC chat room to talk with us directly.**
 
 https://friendup.cloud/community/irc-channel/
