@@ -2,7 +2,7 @@
 
 The Friend Unifying Platform is a large project. It consists of a serving kernel and a responsive Workspace that can adapt to various GUI paradigms. These two units merge to form one OS that uses the internet as a computer. In this Wiki, we will dig a little bit deeper - hopefully answering a few questions at the same time.
 
-*PS:* When downloading the source code - we urge you to use the stable branch '1.0.0'. The 'master' branch is experimental and your mileage may vary!
+**PS: When downloading the source code - we urge you to use the stable branch '1.0.0'. The 'master' branch is experimental and your mileage may vary!**
 
 *The project is actively searching for contributors in several fields:*
 
