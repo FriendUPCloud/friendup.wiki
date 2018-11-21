@@ -17,6 +17,6 @@ When you are working on a new feature, or even a bugfix, make sure you are commi
 
 # Project managers
 
-Each major section of the Friend codebase is administered by a project manager. Please look at the page; project managers, for an updated list.
+Each major section of the Friend codebase is administered by a project manager. Please look at the page; [project managers](https://github.com/FriendUPCloud/friendup/wiki/Project-management), for an updated list.
 
 
