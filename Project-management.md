@@ -13,21 +13,21 @@ The project managers are listed with the following information:
 
 {name} - {e-mail} - {handle}
 
-*Thomas Wollburg - tw@friendup.cloud - thomaswollburg*
+**Thomas Wollburg - tw@friendup.cloud - thomaswollburg**
 
 * Friend Office
 
-*Pawel Stefanski - ps@friendup.cloud - stefkosdev*
+**Pawel Stefanski - ps@friendup.cloud - stefkosdev**
 
 * Friend Core
 
-*Hogne Titlestad - ht@friendup.cloud - titlestad*
+**Hogne Titlestad - ht@friendup.cloud - titlestad**
 
 * Friend Workspace
 * Friend VR
 * Friend Modules
 
-*Espen Olsen - eo@friendup.cloud - sokken*
+**Espen Olsen - eo@friendup.cloud - sokken**
 
 * Friend Chat
 * Friend Presence
