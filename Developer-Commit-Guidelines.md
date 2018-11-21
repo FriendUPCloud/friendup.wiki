@@ -11,7 +11,7 @@ A message will be passed to the Team each time this document is updated.
 When you are working on a new feature, or even a bugfix, make sure you are committing to a separate branch until you have made sure that your fix or feature is working.
 
 1. Name your branch like this: dev-feature-myfeature
-2. Once you have completed your code, merge Master into your branch
+2. Once you have completed your code, merge Master into your branch to test with the updated common codebase
 3. Contact your project manager and ask him or her to organize a test
 4. Once your project manager have cleared your feature or bugfix as working, merge into Master
 
