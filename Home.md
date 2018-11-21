@@ -23,7 +23,7 @@ The Wiki, due to a lack of proper organizing of content on Github (:cat:), is or
 
 Please contact the OSS project at:
 
- * tw@friendup.cloud - Thomas Wollburg, VP of Research & Development
+ * tw@friendup.cloud - Thomas Wollburg, Chief Technology Officer
  * ht@friendup.cloud - Hogne Titlestad, Chief Technology Architect
 
 ... or simply perform a pull request.
