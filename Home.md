@@ -6,8 +6,6 @@ The Friend Unifying Platform is a large project. It consists of a serving kernel
 
 The Wiki, due to a lack of proper organizing of content on Github (:cat:), is organized in a hexadecimal list, from 1-F, and is thus sorted by importance.
 
-**PS: When downloading the source code - we urge you to use the branch '1.1'. The 'master' branch is dynamic and your mileage may vary!**
-
 *The project is actively searching for contributors in several fields:*
 
  * Friend Core - our C based serving kernel
