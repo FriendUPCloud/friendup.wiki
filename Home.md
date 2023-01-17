@@ -21,7 +21,7 @@ The Wiki, due to a lack of proper organizing of content on Github (:cat:), is or
 
 Please contact the OSS project at:
 
- * ht@friendup.cloud - Hogne Titlestad, Founder, Technology Architect
+ * ht@friendos.com - Hogne Titlestad, Founder, Technology Architect
 
 ... or simply perform a pull request.
 
