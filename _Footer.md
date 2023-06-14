@@ -1,0 +1,1 @@
+Friend Operating System - https://friendos.com - https://friendsoftwarelabs.com
