@@ -1,1 +1,1 @@
-Friend Operating System - https://friendos.com - https://friendsoftwarelabs.com
+Friend Operating System - https://friendos.com - https://friendsoftwarelabs.com - https://discord.gg/zB7uyfPDyb
